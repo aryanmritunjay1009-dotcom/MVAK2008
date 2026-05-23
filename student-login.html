@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Login | MAA VIDYADAYINI ADHAYAN KENDRA</title>
+  <meta name="description" content="Student login for MAA VIDYADAYINI ADHAYAN KENDRA.">
+  <script>
+    window.mvakIdentityCallback = window.location.hash || window.location.search || "";
+    if (window.mvakIdentityCallback.includes("_token=")) {
+      sessionStorage.setItem("mvakIdentityCallback", window.mvakIdentityCallback);
+    }
+  </script>
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=20260511a">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+<body>
+  <main class="portal-page">
+    <div class="container">
+      <a class="back-link" href="index.html">Back to Website</a>
+      <section class="portal-card reveal is-visible">
+        <div class="portal-intro">
+          <p class="eyebrow">Student Portal</p>
+          <h1>Student Login</h1>
+          <p>Sign in with your approved student account to access study notes, announcements, and dashboard resources.</p>
+        </div>
+
+        <form class="form-card" id="loginForm" novalidate>
+          <h3>Student Access</h3>
+          <p>Use the secure Netlify Identity login connected to this website.</p>
+          <button class="btn btn-primary" type="submit">Open Secure Login</button>
+          <p class="form-status" id="loginStatus" aria-live="polite"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+      <div class="container footer-grid">
+        <p>&copy; 2008-2026 MAA VIDYADAYINI ADHAYAN KENDRA, Patna. All Rights Reserved.</p>
+        <p class="footer-credit"><span>Designed, Developed &amp; Managed By</span><span class="developer-signature" aria-label="MRITUNJAY ARYAN"><span aria-hidden="true">MRITUNJAY ARYAN</span></span></p>
+        <small>Made possible with</small>
+        <small>VS Code  |  Chat GPT  |  Codex  |  Antigravity  |  Netlify</small>
+      </div>
+    </footer>
+
+  <script src="js/script.js?v=20260511a"></script>
+</body>
+</html>
